@@ -1,5 +1,5 @@
 import NavBar from "./components/navBar";
-import { Route } from "react-router-dom";
+import { Route, Switch } from "react-router-dom";
 import Home from './components/home'
 import Login from './components/login'
 import Posts from './components/posts'
@@ -10,10 +10,12 @@ function App() {
   return (
       <>
           <NavBar />
-          <Route path='/' component={Home} />
-          <Route path='/login' component={Login} />
-          <Route path='/posts' component={Posts} />
-          <Route path='/dashboard' component={Dashboard} />
+          <Switch>
+              <Route path='/login' component={Login} />
+              <Route path='/posts' component={Posts} />
+              <Route path='/dashboard' component={Dashboard} />
+              <Route path='/' component={Home} />
+          </Switch>
       </>
   );
 };
