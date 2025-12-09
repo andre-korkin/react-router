@@ -2,8 +2,8 @@ import NavBar from "./components/navBar";
 import { Route, Switch } from "react-router-dom";
 import Home from './components/home'
 import Login from './components/login'
-import Posts from './components/posts'
 import Dashboard from './components/dashboard'
+import Posts from "./components/posts";
 
 
 function App() {
@@ -12,7 +12,7 @@ function App() {
           <NavBar />
           <Switch>
               <Route path='/login' component={Login} />
-              <Route path='/posts' component={Posts} />
+              <Route path='/posts/:postId?' component={Posts} />
               <Route path='/dashboard' component={Dashboard} />
               <Route path='/' component={Home} />
           </Switch>
